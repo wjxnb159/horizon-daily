@@ -46,6 +46,8 @@ jobs:
         run: |
           python scripts/clean_posts.py horizon/docs
           cp site/_config.yml horizon/docs/_config.yml
+          mkdir -p horizon/docs/_layouts
+          cp site/_layouts/default.html horizon/docs/_layouts/default.html
           cp site/_includes/head-custom.html horizon/docs/_includes/head-custom.html
           cp site/assets/css/horizon.css horizon/docs/assets/css/horizon.css
           cp site/assets/js/ui-enhance.js horizon/docs/assets/js/ui-enhance.js
