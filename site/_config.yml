@@ -1,4 +1,3 @@
-theme: jekyll-theme-cayman
 title: Horizon Daily · 我的 AI 日报
 description: AI 每日精选中英双语科技资讯
 baseurl: "/horizon-daily"
@@ -18,5 +17,10 @@ defaults:
   - scope:
       path: ""
       type: "posts"
+    values:
+      layout: "default"
+  - scope:
+      path: ""
+      type: "pages"
     values:
       layout: "default"
