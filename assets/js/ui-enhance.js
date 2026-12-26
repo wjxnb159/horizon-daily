@@ -16,6 +16,7 @@
     if (main.querySelector('.hz-stats')) return;
     var quote = main.querySelector('blockquote');
     var m = quote && quote.textContent.match(/从\s*(\d+)\s*条内容中筛选出\s*(\d+)\s*条/);
+    if (!m) return;
     var dateMatch = (document.title || '').match(/(\d{4}-\d{2}-\d{2})/);
     var banner = document.createElement('div');
     banner.className = 'hz-stats';
