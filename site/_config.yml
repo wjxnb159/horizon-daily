@@ -1,0 +1,22 @@
+theme: jekyll-theme-cayman
+title: Horizon Daily · 我的 AI 日报
+description: AI 每日精选中英双语科技资讯
+baseurl: "/horizon-daily"
+url: "https://wjxnb159.github.io"
+
+markdown: kramdown
+future: true
+plugins:
+  - jekyll-feed
+feed:
+  path: feed.xml
+exclude:
+  - ".github"
+  - "node_modules"
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "default"
