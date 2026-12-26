@@ -5,137 +5,166 @@ date: 2026-12-26
 lang: en
 ---
 
-> From 42 items, 6 important content pieces were selected
+> From 42 items, 7 important content pieces were selected
 
 ---
 
 **Technology News**
-1. [Anthropic's claude-code-action repository trends on GitHub](#item-tech-news-1) ⭐️ 7.0/10
-2. [Google Gemini DemoLab collects prompts and skills for reproducing demos](#item-tech-news-2) ⭐️ 7.0/10
-3. [Freenet 1.0 Released for Decentralized Networking](#item-tech-news-3) ⭐️ 7.0/10
-4. [Ant Ling open-sources Ling-3.3-flash with 1M-token context](#item-tech-news-4) ⭐️ 7.0/10
-5. [China chip equipment imports hit record $31.5B](#item-tech-news-5) ⭐️ 7.0/10
-6. [Rust rewrite of WeChat protocol claims full standalone client](#item-tech-news-6) ⭐️ 7.0/10
+1. [Reverse API Engineer: Typed API Clients from Website Traffic](#item-tech-news-1) ⭐️ 7.0/10
+2. [Alibaba open-sources hybrid LLM and static-analysis code review tool](#item-tech-news-2) ⭐️ 7.0/10
+3. [Freenet 1.0 Released as Rust Rewrite of Decentralized Network](#item-tech-news-3) ⭐️ 7.0/10
+4. [Author's Account of Building a Ruby Compiler Resonates on Hacker News](#item-tech-news-4) ⭐️ 7.0/10
+5. [Report: North Korean Hackers Used U.S. AI Tools to Steal 1,400+ Victims' Files](#item-tech-news-5) ⭐️ 7.0/10
+6. [Ant Ling open-sources Ling-3.3-flash with 1M-token context](#item-tech-news-6) ⭐️ 7.0/10
+7. [China chip equipment imports hit record $31.5B, shifting to etch and deposition](#item-tech-news-7) ⭐️ 7.0/10
 
 ---
 
 ## Technology News
 
-<a id="item-tech-news-1"></a>
-### [Anthropic's claude-code-action repository trends on GitHub](https://github.com/anthropics/claude-code-action) ⭐️ 7.0/10
+### [Reverse API Engineer: Typed API Clients from Website Traffic](https://github.com/kalil0321/reverse-api-engineer) ⭐️ 7.0/10
+{: #item-tech-news-1}
 
-The anthropics/claude-code-action repository appeared on GitHub's daily trending list on December 26 with 10,893 total stars and 251 stars added that day. The repository is written in TypeScript and is hosted under Anthropic's organization. The trending listing itself carries no release, version, or feature information, so the only new signal is the attention the project is receiving rather than a change to the software.
+kalil0321/reverse-api-engineer is a Python repository trending on GitHub for turning websites into typed API clients that work with Claude Code, Codex, Cursor, and OpenCode. The GitHub trending listing reports 12,337 total stars and 1,377 stars added today. The available source is only that listing, so it provides no release version, license details, or independent verification of reliability.
 
-github · anthropics · Dec 26, 14:50
+github · kalil0321 · Dec 26, 14:54
 
-**「What the action does」** The repository provides a general-purpose Claude Code action for GitHub pull requests and issues that can answer questions and implement code changes, activating based on workflow context such as @claude mentions, issue assignments, or explicit automation prompts. It builds on the Claude GitHub App, which is shared across Claude's GitHub integrations, including Claude Code, Code Review, and auto-fix for pull requests in cloud sessions.
+**「How it works」** The project's README says users can browse a site themselves or let an agent browse it, then receive a clean, typed client for the endpoints the site actually uses. Its website describes generation in ten languages from the requests the site makes.
 
-**References**
-
-- [GitHub - anthropics/claude-code-action](https://github.com/anthropics/claude-code-action)
-- [Claude Code GitHub Actions - Claude Code Docs](https://code.claude.com/docs/en/github-actions)
-
-**Tags**: `#AI coding agents`, `#GitHub Actions`, `#Claude Code`, `#Developer tooling`, `#TypeScript`
-
----
-
-<a id="item-tech-news-2"></a>
-### [Google Gemini DemoLab collects prompts and skills for reproducing demos](https://github.com/google-gemini/demolab) ⭐️ 7.0/10
-
-Google's google-gemini/demolab repository has drawn 10,589 GitHub stars, including 736 in the past day, and is written in JavaScript. It collects skills, prompts, and scripts intended for building and reproducing Gemini model demos. The listing provides no release notes, version numbers, or benchmark results, so the available evidence documents the repository's contents and popularity rather than a new model capability.
-
-github · google-gemini · Dec 26, 14:50
-
-**「Background」** The repository describes its skills as a lightweight, open technique for giving coding agents reusable craft, design, and workflow guidance when a task needs it, without adding that guidance to every prompt. It hosts skills built and tested by the Gemini team for designing and building apps, web interfaces, and interactive demos.
-
-**「Impact」** Developers can browse and install the skills interactively with \`npx ctx7 skills install /google-gemini/demolab\`, or install them through the Antigravity AGY CLI, according to the repository listing.
+**「Developer impact」** In agent mode, a browser visits the site using a user-supplied goal and network traffic is captured to a HAR file, so the generated client reflects the endpoints observed during that session.
 
 **References**
 
-- [GitHub - google-gemini/demolab: Skills, prompts, and scripts ...](https://t.co/w7WKVt0c5W)
-- [GitHub - google - gemini / demolab : Skills, prompts, and scripts used to...](https://github.com/google-gemini/demolab)
+- [GitHub - kalil 0321 / reverse - api - engineer : Reverse engineer any...](https://github.com/kalil0321/reverse-api-engineer)
+- [Turn websites into APIs · Reverse API Engineer](https://reverseapi.dev/)
+- [Reverse API Engineer - GitHub](https://github.com/kalil0321/reverse-api-engineer)
 
-**Tags**: `#Gemini`, `#Google`, `#AI developer tooling`, `#prompts`, `#open source`
+**Tags**: `#developer-tools`, `#api-clients`, `#ai-coding-agents`, `#reverse-engineering`, `#python`
 
 ---
 
-<a id="item-tech-news-3"></a>
-### [Freenet 1.0 Released for Decentralized Networking](https://freenet.org/about/news/freenet-1-0/) ⭐️ 7.0/10
+### [Alibaba open-sources hybrid LLM and static-analysis code review tool](https://github.com/alibaba/open-code-review) ⭐️ 7.0/10
+{: #item-tech-news-2}
 
-Freenet 1.0 has been released, marking the 1.0 milestone for the long-running decentralized, censorship-resistant networking project. The milestone is relevant to users and developers of anonymous, peer-to-peer networking tools. No release notes or technical specifications were included in the supplied item, so specific capabilities, compatibility, and availability details are not established here.
+Alibaba's \`open-code-review\` repository appeared on GitHub's daily trending list with 61,625 total stars and 437 added that day. Written in Go, the project is described as a "hybrid architecture" review tool that combines deterministic pipelines with an LLM agent to produce line-level comments, and it ships a built-in multi-language ruleset covering null-pointer exceptions, thread safety, XSS and SQL injection, with compatibility for OpenAI and Anthropic models. Those capabilities are self-described in the repository's metadata; the available material contains no benchmarks, release notes, setup details, or independent evaluation of review accuracy. No licence, version number, or installation instructions were included in the listing.
+
+github · alibaba · Dec 26, 14:54
+
+**「How it works」** Hybrid review setups run deterministic static-analysis checks first — catching rule violations such as injection flaws or threading bugs — and then pass results to an LLM agent for context-dependent judgment, which is the split Open Code Review advertises. Third-party repository listings describe it as a CLI tool and note an additional "delegation mode" in which the review is performed by an external coding agent \(tool-2-3\), and they repeat the same bundled ruleset and OpenAI/Anthropic compatibility claims as the GitHub description \(tool-2-1\).
+
+**「Why it matters」** A third-party review of the project reports that it is published under the Apache-2.0 licence, which would let teams run the CLI in their own CI pipelines and, because it accepts OpenAI and Anthropic models, evaluate it without switching model providers \(tool-3-2\). Alibaba states the tool began as its internal official AI code review assistant and over roughly two years has served tens of thousands of developers and flagged millions of defects — a vendor claim not independently verified here \(tool-3-1\). A separate blog credits the project with AACR-Bench, a code review benchmark built from 50 open-source repositories, 200 pull requests and 10 programming languages, with 1,505 issues annotated by more than 80 senior engineers, though no results from that benchmark appear in the supplied material \(tool-3-3\).
+
+**References**
+
+- [GitHub - alibaba / open - code - review : Secure, fast, efficient...](https://github.com/alibaba/open-code-review)
+- [OpenCodeReview: Hybrid AI Code Review CLI by Alibaba - ToolAI.io](https://www.toolai.io/github/alibaba/open-code-review)
+- [GitHub - alibaba / open - code - review : Secure, fast, efficient...](https://github.com/alibaba/open-code-review)
+- [Alibaba Open Code Review : AI Reviewer Guide | Asad Webs](https://asadwebs.com/blog/alibaba-open-code-review-ai-code-reviewer)
+- [Open Code Review 2026: CLI, Codex Plugin, Pricing & Alternatives](https://vibecodinghub.org/blog/open-code-review)
+
+**Tags**: `#AI code review`, `#LLM agents`, `#static analysis`, `#open source`, `#Go`
+
+---
+
+### [Freenet 1.0 Released as Rust Rewrite of Decentralized Network](https://freenet.org/about/news/freenet-1-0/) ⭐️ 7.0/10
+{: #item-tech-news-3}
+
+Freenet 1.0 has been released, bringing the long-running decentralized, anonymity-focused networking project to its 1.0 milestone with the codebase reportedly rewritten in Rust. The release targets privacy-focused users and developers building on a peer-to-peer network, but the available announcement evidence does not establish concrete feature, compatibility, or availability details beyond the version number. Discussion around the release focuses on whether its anonymity model provides a meaningful advantage over the conventional internet and on how its node software behaves in practice.
 
 hackernews · theanonymousone · Dec 25, 18:01 · [Discussion](https://news.ycombinator.com/item?id=51052051)
 
-**「Background」** The original Freenet, begun by Ian Clarke in 1999, was renamed Hyphanet in 2023. The Freenet that reached 1.0 was developed for years under the working name Locutus as a ground-up Rust implementation.
+**「Background」** Hyphanet, the original Freenet lineage, has been under continuous development since 2000, and its Freenet 0.7 release in May 2008 added darknet operation. The comments note that the original project was renamed Hyphanet and that the current Freenet codebase is a Rust rewrite descended from Locutus, while Hyphanet’s site now carries a “Looking for Locutus?” notice.
 
-**「Community Discussion」** Commenters debated whether strong anonymity is Freenet's key differentiator, with one arguing that without it the project has little advantage over the wider internet. Others clarified its distinction from the older Hyphanet codebase and reported that uninstalling the software left root-owned symlinks, which one user called too intrusive.
+**「Impact」** Freenet 1.0 is positioned as a decentralized replacement for the web that lets developers build serverless, real-time applications and lets users reach them through a browser or native client without giving an application’s creator inherent control over users; potential adopters will still need to judge whether running the node software fits their deployment and support constraints.
+
+**「Community Discussion」** Commenters debated Freenet’s core value: one argued that if Freenet does not provide strong anonymity it has essentially no unique selling point over the conventional internet, while another said anonymity for consumers, creators, and persistent pseudonymous identities should be treated as separate properties. A user also reported that stopping Freenet from serving peers was difficult—\`freenet service uninstall\` and quitting the Mac app left it running, and root-owned symlinks required manual removal—which they cited as making the software feel too intrusive.
 
 **References**
 
-- [Freenet 1.0 Isn't the Freenet You Remember — And That's the ...](https://dev.to/korayyalcin/freenet-10-isnt-the-freenet-you-remember-and-thats-the-interesting-part-2nle)
-- [Freenet 1.0 Released: A New Take on Decentralized Networks](https://daily.steinslab.io/en/events/2026-12-26-freenet-1-0-decentralized-network/)
+- [Hyphanet - Wikipedia](https://en.wikipedia.org/wiki/Hyphanet)
+- [Hyphanet](https://www.hyphanet.org/)
+- [Freenet 1.0 | Freenet](https://freenet.org/about/news/freenet-1-0/)
 
-**Tags**: `#Freenet`, `#decentralized networks`, `#anonymity`, `#privacy`, `#open source`
+**Tags**: `#Freenet`, `#decentralized networks`, `#anonymity and privacy`, `#Rust`, `#peer-to-peer`
 
 ---
 
-<a id="item-tech-news-4"></a>
-### [Ant Ling open-sources Ling-3.3-flash with 1M-token context](https://www.bjnews.com.cn/detail/1798260168129048.html) ⭐️ 7.0/10
+### [Author's Account of Building a Ruby Compiler Resonates on Hacker News](https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/) ⭐️ 7.0/10
+{: #item-tech-news-4}
 
-Ant Ling released and open-sourced Ling-3.3-flash on December 26, with support for a 1-million-token context window. Pricing is 2.2 yuan per million input tokens, 8.8 yuan per million output tokens, and 0.22 yuan for cache hits. According to third-party Artificial Analysis, its Intelligence Index score rose from 30 for the previous generation to 41, which the report says ranks second among open models worldwide and first among open Flash models.
+The author published "I Built a Ruby Compiler \(Part 2\)," a personal write-up that was then shared on Hacker News, where readers responded with praise and reflections on how AI-assisted coding has changed their own work. The supplied material contains no post text, so the compiler's design, target, release status, and any measured performance remain unavailable; the discussion is the only substantive evidence here, and it focuses on AI-assisted development and engineering judgment rather than compiler internals. One commenter explicitly asked for benchmarks against TruffleRuby, which no supplied material provides.
+
+hackernews · azhenley · Dec 25, 20:05 · [Discussion](https://news.ycombinator.com/item?id=51053272)
+
+**「Context」** The title indicates a second installment, meaning the write-up continues an earlier account of the same project, but neither the first part nor the text of this one was supplied. Ruby's dynamic typing, open classes, and runtime metaprogramming add difficulty to compiling the language relative to statically typed ones, which is the general context in which readers would evaluate a new Ruby compiler against existing implementations.
+
+**「What readers can and cannot take away」** Because the supplied evidence includes no benchmarks, architecture details, or release artifacts, developers cannot use this item to assess whether the compiler is faster or more capable than an existing implementation; it stands as an experience report on the building process rather than a verifiable performance claim.
+
+**「Community discussion」** Commenters praised the write-up's execution and candid tone, with one saying the author's description of an "AI crisis" mirrors their own daily experience and that their skill at defining software and explaining systems has grown while they increasingly credit the AI for the coding itself. Another reported a humbling year in which AI-assisted work produced better software than their own hand-written code had, while a third asked the author to benchmark against TruffleRuby, calling it the fastest implementation. These are individual opinions and requests, not consensus or measured results, and the supplied comment excerpts are truncated.
+
+**Tags**: `#Ruby`, `#compiler construction`, `#AI-assisted programming`, `#software engineering`
+
+---
+
+### [Report: North Korean Hackers Used U.S. AI Tools to Steal 1,400+ Victims' Files](https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH) ⭐️ 7.0/10
+{: #item-tech-news-5}
+
+A Telegram summary of a Wall Street Journal investigation reports that North Korean hackers used American AI tools to develop malware and that related servers held files stolen from more than 1,400 victims. The summary says the group compromised computers of at least five Binance employees, including two executives, before the October Binance theft of more than $6 billion. It also says Claude chat titles showed attempts to steal passwords and keyboard input, and describes a playbook of fake video calls, recorded victims, and malicious app “updates” used to steal cryptocurrency and lure further victims. The post is a brief aggregation and does not provide independent technical verification of the Journal’s findings.
+
+telegram · zaihuapd · Dec 26, 05:56
+
+**「Background」** Earlier reporting on the Binance case described North Korean actors using fake job interviews and employment fraud to practice on smaller targets before the larger theft. The employee compromises described in the Journal report are said to have occurred before that October incident, which involved about $6.3 billion.
+
+**「Impact」** The FBI attributed the October Binance theft to North Korea, so the reported pre-theft access to five employee computers, including two executives, makes staff endpoints and the attackers’ use of AI tools a concrete investigative focus for crypto firms reviewing similar losses.
+
+**References**
+
+- [Binance Employees Hacked Before the Big Heist, But by Which Team?](https://briefduck.com/en/news/105121/binance-employees-hacked-before-the-big-heist-but-by-which-team)
+- [North Korean hackers perfected a playbook for the Binance heist](https://asiatimes.com/2026/11/north-korean-hackers-perfected-a-playbook-for-the-binance-heist/)
+- [2026 Binance hack - Wikipedia](https://en.wikipedia.org/wiki/2026_Binance_hack)
+- [A simple explainer of the massive crypto heist at Binance : NPR](https://www.npr.org/2026/10/31/nx-s1-6024426/binance-crypto-heist-cyber-criminals-north-korea)
+- [North Korea Responsible for $6 Billion+ Binance Attack — FBI](https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack)
+
+**Tags**: `#AI security`, `#cybersecurity`, `#North Korea`, `#malware`, `#cryptocurrency`
+
+---
+
+### [Ant Ling open-sources Ling-3.3-flash with 1M-token context](https://www.bjnews.com.cn/detail/1798260168129048.html) ⭐️ 7.0/10
+{: #item-tech-news-6}
+
+Ant Ling has released and open-sourced Ling-3.3-flash, a model that supports a 1 million-token context window. Pricing is set at 2.2 yuan per million input tokens, 8.8 yuan per million output tokens, and 0.22 yuan per million cached input tokens. The release cites Artificial Analysis's intelligence index, where the model scored 41, up from 30 for the previous generation, ranking second among global open-weight models and first among open-weight Flash models.
 
 telegram · zaihuapd · Dec 26, 07:55
 
-**「Background」** Ling-3.3-flash succeeds Ling-3.2-flash at the same parameter scale; a Hugging Face listing describes the new version as a multimodal model accepting text, image, and video input within a 1M-token context \(tool-2-1, tool-2-2\). The ranking is based on Artificial Analysis Intelligence Index v5.1.1, where Artificial Analysis reports a median score of 30 among open-weight models with more than 150B parameters \(tool-2-3\).
+**「Background」** Artificial Analysis, the third-party evaluator whose index the release cites, lists Ling 3.3 Flash at 41, above the 30 median for open-weight models with more than 150B parameters, but notes that the model generated 195k output tokens per task versus a 134k median, which Artificial Analysis describes as somewhat verbose \[tool-2-1\]. That distinction matters because the index measures task performance, not the token efficiency or total cost of using the model.
+
+**「Impact」** At the published rates, output tokens cost four times as much as input tokens and cached input costs one-tenth of the input rate, so cost planning should focus on generation length and cache-hit ratio. The release does not name an open-source license or describe the model architecture, so teams planning self-hosting will need to confirm those terms before deployment.
 
 **References**
 
-- [蚂 蚁 百 灵 Ling - 3 . 3 - flash 发布 并同步适配平头哥芯片](https://www.zhitongcaijing.com/content/detail/1542921.html)
-- [inclusionAI/ Ling - 3 . 3 - flash · Hugging Face](https://huggingface.co/inclusionAI/Ling-3.3-flash)
-- [Ling 3 . 3 Flash - Intelligence, Performance & Price... | Artificial Analysis](https://artificialanalysis.ai/models/ling-3-3-flash)
+- [Ling 3.3 Flash: Intelligence, Performance & Price Analysis](https://artificialanalysis.ai/models/ling-3-3-flash)
 
-**Tags**: `#open-source AI`, `#LLM release`, `#model benchmarking`, `#long context`, `#AI pricing`
+**Tags**: `#open-source AI`, `#LLM release`, `#model benchmarks`, `#long context`, `#AI pricing`
 
 ---
 
-<a id="item-tech-news-5"></a>
-### [China chip equipment imports hit record $31.5B](https://www.tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys) ⭐️ 7.0/10
+### [China chip equipment imports hit record $31.5B, shifting to etch and deposition](https://www.tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys) ⭐️ 7.0/10
+{: #item-tech-news-7}
 
-China imported a record $31.5 billion of semiconductor production equipment in the first 11 months of 2026, according to SemiAnalysis data cited by Tom's Hardware. Although Chinese chipmakers were expected to accelerate lithography purchases before the MATCH Act takes effect at the end of 2026, buying instead shifted toward etch and deposition tools while lithography purchases slowed. Singapore and Malaysia have also become important sources of wafer-fab equipment for China as U.S. suppliers expand production in Southeast Asia.
+China imported a record $31.5 billion of semiconductor production equipment in the first 11 months of 2026, according to SemiAnalysis data cited by Tom's Hardware. Purchasing shifted toward etch and deposition tools and away from lithography, despite expectations that Chinese chipmakers would accelerate lithography purchases before the MATCH Act takes effect at the end of 2026. Singapore and Malaysia also became important sources of equipment for Chinese fabs as US suppliers expanded production in Southeast Asia.
 
 telegram · zaihuapd · Dec 26, 12:13
 
-**「Background」** The import figures cover foreign-sourced semiconductor production equipment across categories such as lithography, etch and deposition, so the mix of tool types matters as much as the total. The MATCH Act is scheduled to take effect at the end of 2026, the deadline that had shaped expectations of a lithography buying surge.
+**「Background」** The MATCH Act—the Multilateral Alignment of Technology Controls on Hardware—is proposed US legislation that would tighten export controls on semiconductor manufacturing equipment and press allied suppliers to align; it still requires congressional passage and presidential signature. Asia Times reported in November 2026 that the measure could ban countrywide DUV immersion lithography exports to China and leave ASML machines harder to service.
 
-**「Impact」** Customs data compiled by SemiAnalysis put the January–November total at $31.5 billion, up 3.3% from $30.5 billion in the same period of 2025. The total excludes December shipments, so Chinese fabs increased overall equipment purchases year over year even as lithography buying slowed.
-
-**References**
-
-- [China 's chipmaking equipment imports hit a record $ 31 . 5 billion ...](https://www.tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys)
-
-**Tags**: `#semiconductors`, `#chip manufacturing equipment`, `#supply chains`, `#China`, `#lithography`
-
----
-
-<a id="item-tech-news-6"></a>
-### [Rust rewrite of WeChat protocol claims full standalone client](https://github.com/thisnick/agent-wechat) ⭐️ 7.0/10
-
-A GitHub project called agent-wechat claims to implement a standalone WeChat client in pure Rust, including a from-scratch reconstruction of WeChat's native protocol stack and in-place read/write access to WeChat's Linux encrypted database. The claimed feature set covers 1:1 and group voice/video calls, SILK audio, Channels, Moments, saved notes, transfers and red packets, Official Accounts, and mini-programs. The same Rust implementation is said to power native desktop, CLI, HTTP/SSE/WebSocket API, and AI-agent integrations, with a core compilable to WASM for third-party reuse. The author claims roughly 750,000 lines were written in under 11 months, largely solo with AI assistance; these scope, provenance, and completeness claims are unverified and no independent benchmark or security review was supplied.
-
-telegram · zaihuapd · Dec 26, 14:33
-
-**「Background」** Third-party WeChat automation has commonly depended on GUI automation, RPA, or Windows DLL/memory hooks that break when the official client updates, whereas agent-wechat says it talks to WeChat directly in Rust without an official app or RPA layer. Its documented surfaces share a Rust backend and protocol libraries across a desktop UI, CLI/HTTP API, and an OpenClaw agent integration.
-
-**「Impact」** For developers and organizations considering third-party WeChat automation, Tencent has previously asked GitHub to remove open-source WeChat export tools on privacy grounds, and a related project faced legal accusations of circumventing access controls under 17 U.S.C. §1201. That history makes takedown and legal exposure material concerns before adoption, especially given the absence of an independent security review in the supplied materials.
+**「Impact」** For Chinese fab operators, the practical constraint is timing: etch and deposition tools are arriving while lithography purchases slow, so capacity additions that require new patterning systems remain dependent on limited ASML supply.
 
 **References**
 
-- [GitHub - thisnick / agent - wechat : Open source WeChat client ...](https://github.com/thisnick/agent-wechat)
-- [agent - wechat | agent - wechat](https://thisnick.github.io/agent-wechat/)
-- [Agent - wechat architecture diagram ( thisnick / agent - wechat )](https://gitdiagram.com/thisnick/agent-wechat)
-- [Tencent crackdown on third-party WeChat backup tools sparks ...](https://www.scmp.com/tech/tech-trends/article/3341003/tencent-crackdown-third-party-wechat-backup-tools-sparks-privacy-debate)
-- [Tencent's Legal Accusations | ellermister/wechat-clean | DeepWiki](https://deepwiki.com/ellermister/wechat-clean/3.1-tencent&#x27;s-legal-accusations)
+- [US lawmakers seek to block China ’s DUV lithography ... - Asia Times](https://asiatimes.com/2026/04/us-lawmakers-seek-to-block-chinas-duv-lithography-access/)
+- [US MATCH Act may idle ASML's DUV machines in China - Asia Times](https://asiatimes.com/2026/11/us-match-act-may-idle-asmls-duv-machines-in-china/)
+- [The US looks set to reignite the trade war with China . - Doomberg](https://newsletter.doomberg.com/p/match-kings)
 
-**Tags**: `#Rust`, `#reverse engineering`, `#open source`, `#messaging protocol`, `#WeChat`
+**Tags**: `#semiconductors`, `#chipmaking equipment`, `#supply chain`, `#export controls`, `#China`
 
 ---
