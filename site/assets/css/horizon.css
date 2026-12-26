@@ -38,6 +38,14 @@
 
 html { scroll-behavior: smooth; }
 
+#skip-to-content {
+  position: absolute; left: -9999px; top: 0;
+  background: #4338ca; color: #fff;
+  padding: .5em 1em; border-radius: 0 0 10px 0;
+  font-size: .85em; z-index: 2000;
+}
+#skip-to-content:focus { left: 0; }
+
 body {
   background: var(--hz-bg) !important;
   background-image: radial-gradient(circle at 12% 8%, rgba(236,72,153,.10), transparent 32%),
@@ -304,7 +312,7 @@ body {
   padding: .35em .7em;
   border: 1px solid rgba(255,255,255,.5) !important;
   border-radius: 999px;
-  background: rgba(255,255,255,.18) !important;
+  background: rgba(20,16,60,.32) !important;
   color: #fff !important;
   font-size: .8em; font-weight: 700;
   box-shadow: 0 4px 14px rgba(0,0,0,.15);
