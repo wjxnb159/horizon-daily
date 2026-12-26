@@ -42,6 +42,14 @@ jobs:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
         run: uv run horizon --hours 24
 
+      - name: Clean Markdown & apply colorful UI
+        run: |
+          python scripts/clean_posts.py horizon/docs
+          cp site/_config.yml horizon/docs/_config.yml
+          cp site/_includes/head-custom.html horizon/docs/_includes/head-custom.html
+          cp site/assets/css/horizon.css horizon/docs/assets/css/horizon.css
+          cp site/assets/js/ui-enhance.js horizon/docs/assets/js/ui-enhance.js
+
       - name: Set current date
         run: echo "DATE=$(date +'%Y-%m-%d')" >> $GITHUB_ENV
 
